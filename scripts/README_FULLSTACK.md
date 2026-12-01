@@ -1,0 +1,3 @@
+# Full-stack installer
+
+`scripts/install_fullstack.ps1` expects the release ZIP extracted into a separate directory; it copies only backend/frontend/docs/scripts source files into the EXISTING fixed Day48 repository. It stops if the `.git` root or experiment registry is missing. It skips existing backend/frontend README and AGENTS rules; non-identical other source files are backed up under a timestamped system TEMP folder before updating. It never deletes model files, does not push or commit to Git, and does not retrain. Run package installer from its extracted release directory, not from the repository itself unless the package is copied there deliberately.
