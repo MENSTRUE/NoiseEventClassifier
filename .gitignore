@@ -1,0 +1,55 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+runs/
+wandb/
+mlruns/
+datasets/
+data/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Day48: local/private configuration
+.env.*
+!.env.example
+# Python and notebook cache
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+# Raw audio, datasets and training caches
+dataset/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.npy
+*.npz
+*.parquet
+*.csv.gz
+# Trained weights / export artifacts (store externally)
+*.ckpt
+*.safetensors
+*.joblib
+*.pkl
+*.tar.gz
+*.tgz
+# Local outputs
+outputs/
+cache/
+checkpoints/
+logs/
+tmp/
+temp/
+# Secrets and platform clutter
+*.key
+*.pem
+.DS_Store
+Thumbs.db

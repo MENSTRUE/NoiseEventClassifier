@@ -1,0 +1,6 @@
+﻿PROJECT=D:\porto\100 day\day 48
+DATASET_STORAGE=D:\porto\100 day\Environment_Datasets\Day48_NoiseEvent_Classifier
+DATASET_STATUS=NOT_VERIFIED
+
+D:\porto\100 day\Environment_Datasets\Day48_NoiseEvent_Classifier\ESC-50_original.zip
+D:\porto\100 day\Environment_Datasets\Day48_NoiseEvent_Classifier\UrbanSound8K.tar.gz
