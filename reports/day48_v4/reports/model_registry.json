@@ -1,0 +1,193 @@
+{
+  "project": "Day48 NoiseEvent Classifier V4",
+  "generated_utc": "2026-12-01T13:13:25.340517+00:00",
+  "data_root": "/kaggle/input/datasets/loliwibu/noiseevent-classifier-dataset",
+  "model": "PANNs CNN14 frozen embedding + supervised heads",
+  "pretrained_weights_sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31",
+  "pretrained_checkpoint_url": "https://zenodo.org/records/3987831",
+  "sample_rate": 32000,
+  "audio_lengths": {
+    "urban": 4,
+    "esc50": 5
+  },
+  "seed": 42,
+  "model_selection": "validation macro-F1",
+  "evaluation": "modified original folds with source-group embargo; exploratory holdout",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "librosa": "0.11.0",
+    "soundfile": "0.14.0"
+  },
+  "datasets": {
+    "esc50": {
+      "validation": {
+        "selection": "mlp",
+        "competitors": {
+          "logreg": {
+            "validation": {
+              "accuracy": 0.914572864321608,
+              "macro_f1": 0.9144374416433239,
+              "balanced_accuracy": 0.915
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/esc50_panns_logreg.joblib"
+          },
+          "ridge": {
+            "validation": {
+              "accuracy": 0.8994974874371859,
+              "macro_f1": 0.8989123581956397,
+              "balanced_accuracy": 0.9
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/esc50_panns_ridge.joblib"
+          },
+          "mlp": {
+            "validation": {
+              "macro_f1": 0.9373697478991596
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/esc50_panns_mlp_best.pt",
+            "epochs": 27
+          }
+        },
+        "counts": {
+          "train": 1200,
+          "val": 398,
+          "test": 400
+        },
+        "test_was_used_for_model_selection": false
+      },
+      "heldout": {
+        "accuracy": 0.9,
+        "macro_f1": 0.8987471060071678,
+        "balanced_accuracy": 0.9,
+        "test_n": 400,
+        "class_count": 50,
+        "champion": "mlp",
+        "test_fold": 5,
+        "protocol": "source embargo on official folds; NOT full cross-validation"
+      },
+      "label_order": [
+        "dog",
+        "rooster",
+        "pig",
+        "cow",
+        "frog",
+        "cat",
+        "hen",
+        "insects",
+        "sheep",
+        "crow",
+        "rain",
+        "sea_waves",
+        "crackling_fire",
+        "crickets",
+        "chirping_birds",
+        "water_drops",
+        "wind",
+        "pouring_water",
+        "toilet_flush",
+        "thunderstorm",
+        "crying_baby",
+        "sneezing",
+        "clapping",
+        "breathing",
+        "coughing",
+        "footsteps",
+        "laughing",
+        "brushing_teeth",
+        "snoring",
+        "drinking_sipping",
+        "door_wood_knock",
+        "mouse_click",
+        "keyboard_typing",
+        "door_wood_creaks",
+        "can_opening",
+        "washing_machine",
+        "vacuum_cleaner",
+        "clock_alarm",
+        "clock_tick",
+        "glass_breaking",
+        "helicopter",
+        "chainsaw",
+        "siren",
+        "car_horn",
+        "engine",
+        "train",
+        "church_bells",
+        "airplane",
+        "fireworks",
+        "hand_saw"
+      ],
+      "source_metadata_sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+      "head_sha256": {
+        "esc50_panns_logreg.joblib": "8461a7c02b45a53311a9de31a8dcf9d9042f80c16a4233c11bc93ac591539fdf",
+        "esc50_panns_ridge.joblib": "e96784325b2eee8d3aec0251342953db48d081275be14b19f3e762e7d7387300",
+        "esc50_panns_mlp_best.pt": "0e03823c58c1a6b879c447cce3cd0d706704423e82cdf1614cb4cad909e1a3d0"
+      }
+    },
+    "urban": {
+      "validation": {
+        "selection": "mlp",
+        "competitors": {
+          "logreg": {
+            "validation": {
+              "accuracy": 0.8529411764705882,
+              "macro_f1": 0.8622296522530375,
+              "balanced_accuracy": 0.8734718416004383
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/urban_panns_logreg.joblib"
+          },
+          "ridge": {
+            "validation": {
+              "accuracy": 0.8394607843137255,
+              "macro_f1": 0.8527903570958287,
+              "balanced_accuracy": 0.8622246505892026
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/urban_panns_ridge.joblib"
+          },
+          "mlp": {
+            "validation": {
+              "macro_f1": 0.9078330693574086
+            },
+            "path": "/kaggle/working/day48_noiseevent_v4/models/urban_panns_mlp_best.pt",
+            "epochs": 20
+          }
+        },
+        "counts": {
+          "train": 7000,
+          "val": 816,
+          "test": 837
+        },
+        "test_was_used_for_model_selection": false
+      },
+      "heldout": {
+        "accuracy": 0.8530465949820788,
+        "macro_f1": 0.8646467507171304,
+        "balanced_accuracy": 0.8660877292159842,
+        "test_n": 837,
+        "class_count": 10,
+        "champion": "mlp",
+        "test_fold": 10,
+        "protocol": "source embargo on official folds; NOT full cross-validation"
+      },
+      "label_order": [
+        "air_conditioner",
+        "car_horn",
+        "children_playing",
+        "dog_bark",
+        "drilling",
+        "engine_idling",
+        "gun_shot",
+        "jackhammer",
+        "siren",
+        "street_music"
+      ],
+      "source_metadata_sha256": "b207f7a53f9e5eb02a5dd71d58fb8b66c88c24c0637b926dc72d9d400a6a2354",
+      "head_sha256": {
+        "urban_panns_logreg.joblib": "49225bbc350c6ccba42bd4dd3fa9f2190e2a24cec86411ac24076a27f7bea75f",
+        "urban_panns_ridge.joblib": "aa4b105eedba7769f3a345aabbe961886d1aa2c16a817b65c6ff772f8939639d",
+        "urban_panns_mlp_best.pt": "44e38ea50c6f704b029f9fa2471224b0428fc5b719bd0e076b03964466c912e1"
+      }
+    }
+  }
+}

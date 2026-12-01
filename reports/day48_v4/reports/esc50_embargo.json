@@ -1,0 +1,32 @@
+{
+  "before": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 2
+  },
+  "after": {
+    "train-val": 0,
+    "train-test": 0,
+    "val-test": 0
+  },
+  "embargo_rows": [
+    {
+      "filename": "4-209698-A-37.wav",
+      "source_id": "209698",
+      "original_split": "val",
+      "protected": "test"
+    },
+    {
+      "filename": "4-234879-A-6.wav",
+      "source_id": "234879",
+      "original_split": "val",
+      "protected": "test"
+    }
+  ],
+  "effective_counts": {
+    "train": 1200,
+    "test": 400,
+    "val": 398,
+    "embargo": 2
+  }
+}

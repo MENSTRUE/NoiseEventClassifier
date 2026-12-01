@@ -53,3 +53,6 @@ temp/
 *.pem
 .DS_Store
 Thumbs.db
+reports/artifacts/
+reports/day48_v4/models/
+*.tar.xz

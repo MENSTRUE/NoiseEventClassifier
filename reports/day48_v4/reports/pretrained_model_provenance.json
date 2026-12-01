@@ -1,0 +1,7 @@
+{
+  "model": "PANNs Cnn14_mAP=0.431",
+  "source_url": "https://zenodo.org/records/3987831",
+  "checkpoint_path": "/root/panns_data/Cnn14_mAP=0.431.pth",
+  "sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31",
+  "bytes": 327428481
+}

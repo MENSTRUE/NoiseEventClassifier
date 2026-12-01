@@ -1,0 +1,9 @@
+{
+  "data_provenance": {
+    "urban": "https://urbansounddataset.weebly.com/urbansound8k.html",
+    "esc50": "https://github.com/karolpiczak/ESC-50"
+  },
+  "model": "https://github.com/qiuqiangkong/audioset_tagging_cnn",
+  "pretrained": "https://zenodo.org/records/3987831",
+  "copyright": "No raw data in output ZIP; verify licenses"
+}

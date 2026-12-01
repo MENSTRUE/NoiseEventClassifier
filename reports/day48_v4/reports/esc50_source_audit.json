@@ -1,0 +1,6 @@
+{
+  "source_root": "/kaggle/input/datasets/loliwibu/noiseevent-classifier-dataset/sources/ESC-50_original/ESC-50-master",
+  "metadata_sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+  "metadata_count": 2000,
+  "audio_count": 2000
+}

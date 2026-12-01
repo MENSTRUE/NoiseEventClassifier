@@ -1,0 +1,6 @@
+{
+  "source_root": "/kaggle/input/datasets/loliwibu/noiseevent-classifier-dataset/sources/UrbanSound8K/UrbanSound8K",
+  "metadata_sha256": "b207f7a53f9e5eb02a5dd71d58fb8b66c88c24c0637b926dc72d9d400a6a2354",
+  "metadata_count": 8732,
+  "audio_count": 8732
+}

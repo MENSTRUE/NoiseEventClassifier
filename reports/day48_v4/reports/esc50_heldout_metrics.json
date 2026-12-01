@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.9,
+  "macro_f1": 0.8987471060071678,
+  "balanced_accuracy": 0.9,
+  "test_n": 400,
+  "class_count": 50,
+  "champion": "mlp",
+  "test_fold": 5,
+  "protocol": "source embargo on official folds; NOT full cross-validation"
+}
